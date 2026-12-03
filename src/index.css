@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: "Plus Jakarta Sans", "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --font-mono: "JetBrains Mono", monospace;
+    --navy-primary: #132347;
+    --navy-deep: #0e1a36;
+    --orange-accent: #ff8a00;
+    --orange-hover: #e67a00;
+    --canvas-bg: #f5f6fa;
+    --lavender-soft: #eef1fc;
+    --mint-soft: #e6f7ef;
+    --mint-text: #0f8a5f;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--canvas-bg);
+    color: #111827;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom thin scrollbar for horizontal filter/date bars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
